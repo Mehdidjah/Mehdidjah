@@ -1,6 +1,6 @@
 {
   "forks": {
-    "captured_at": "2026-12-16T18:56:17+00:00",
+    "captured_at": "2026-12-17T00:56:32+00:00",
     "languages": {
       "Assembly": 14136,
       "Astro": 148080,
@@ -65,19 +65,19 @@
     "repository_count": 47
   },
   "public": {
-    "captured_at": "2026-12-16T18:56:17+00:00",
+    "captured_at": "2026-12-17T00:56:32+00:00",
     "languages": {
       "Astro": 175022,
       "C": 60712,
       "C#": 11411,
       "C++": 232580,
       "CMake": 9305,
-      "CSS": 493025,
+      "CSS": 490654,
       "Dockerfile": 373,
       "Elixir": 211154,
       "GLSL": 1980,
       "HTML": 365965,
-      "JavaScript": 851353,
+      "JavaScript": 851341,
       "Lua": 61238,
       "Makefile": 2496,
       "Python": 93490,
@@ -86,7 +86,7 @@
       "Shell": 24078,
       "Svelte": 231464,
       "Swift": 2445050,
-      "TypeScript": 3599024,
+      "TypeScript": 3577451,
       "Vue": 272752
     },
     "repository_count": 54
