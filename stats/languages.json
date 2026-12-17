@@ -1,6 +1,6 @@
 {
   "forks": {
-    "captured_at": "2026-12-17T00:56:32+00:00",
+    "captured_at": "2026-12-17T07:16:50+00:00",
     "languages": {
       "Assembly": 14136,
       "Astro": 148080,
@@ -65,14 +65,14 @@
     "repository_count": 47
   },
   "public": {
-    "captured_at": "2026-12-17T00:56:32+00:00",
+    "captured_at": "2026-12-17T07:16:50+00:00",
     "languages": {
       "Astro": 175022,
       "C": 60712,
       "C#": 11411,
       "C++": 232580,
       "CMake": 9305,
-      "CSS": 490654,
+      "CSS": 494198,
       "Dockerfile": 373,
       "Elixir": 211154,
       "GLSL": 1980,
@@ -86,7 +86,7 @@
       "Shell": 24078,
       "Svelte": 231464,
       "Swift": 2445050,
-      "TypeScript": 3577451,
+      "TypeScript": 3532628,
       "Vue": 272752
     },
     "repository_count": 54

@@ -25,14 +25,14 @@ Currently working with **Thinkercare Group** and deepening my skills in **JavaSc
 ### GitHub activity
 
 <!-- stats-updated:start -->
-<sub>Updated 2026-12-17 00:56 UTC · Scheduled hourly.</sub>
+<sub>Updated 2026-12-17 07:16 UTC · Scheduled hourly.</sub>
 <!-- stats-updated:end -->
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=bbbddee4c348b3dc" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=bbbddee4c348b3dc" />
-    <img src="./assets/stats-light.svg?v=bbbddee4c348b3dc" alt="Mehdi's yearly GitHub stats: calendar-year contributions including visible private activity, public commits, total stars, pull requests, issues, contributed repositories, and rank" width="495" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=1bb6f8f229439e13" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=1bb6f8f229439e13" />
+    <img src="./assets/stats-light.svg?v=1bb6f8f229439e13" alt="Mehdi's yearly GitHub stats: calendar-year contributions including visible private activity, public commits, total stars, pull requests, issues, contributed repositories, and rank" width="495" />
   </picture>
 </p>
 
@@ -42,19 +42,19 @@ Currently working with **Thinkercare Group** and deepening my skills in **JavaSc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg?v=bbbddee4c348b3dc" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg?v=bbbddee4c348b3dc" />
-    <img src="./assets/streak-light.svg?v=bbbddee4c348b3dc" alt="Mehdi's total GitHub contributions, current daily streak, and longest streak" width="495" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg?v=1bb6f8f229439e13" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg?v=1bb6f8f229439e13" />
+    <img src="./assets/streak-light.svg?v=1bb6f8f229439e13" alt="Mehdi's total GitHub contributions, current daily streak, and longest streak" width="495" />
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/languages-dark-mobile.svg?v=bbbddee4c348b3dc" />
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/languages-light-mobile.svg?v=bbbddee4c348b3dc" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg?v=bbbddee4c348b3dc" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg?v=bbbddee4c348b3dc" />
-    <img src="./assets/languages-light.svg?v=bbbddee4c348b3dc" alt="All of Mehdi's languages by code size across public and private non-fork repositories, including Go, Swift, Elixir, Astro, C, Lua, and Shell; Rust and other fork-only languages are listed separately" width="495" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/languages-dark-mobile.svg?v=1bb6f8f229439e13" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/languages-light-mobile.svg?v=1bb6f8f229439e13" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg?v=1bb6f8f229439e13" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg?v=1bb6f8f229439e13" />
+    <img src="./assets/languages-light.svg?v=1bb6f8f229439e13" alt="All of Mehdi's languages by code size across public and private non-fork repositories, including Go, Swift, Elixir, Astro, C, Lua, and Shell; Rust and other fork-only languages are listed separately" width="495" />
   </picture>
 </p>
 
