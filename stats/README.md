@@ -6,6 +6,7 @@ Each year retains its last successful snapshot. Select a year to view its card.
 
 | Year | Contributions in year | Public commits in year | Total stars | Total PRs | Total issues | Repos in last year | Rank | Last saved (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | :---: | --- |
+| [2027](./2027/README.md) | 0 | 0 | 45 | 5 | 1 | 4 | C+ | 2027-01-01 |
 | [2026](./2026/README.md) | 4,243 | 475 | 45 | 5 | 1 | 4 | B- | 2026-12-31 |
 
 ## What the numbers mean
